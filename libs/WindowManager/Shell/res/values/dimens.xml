@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="resize_handle_touch_area">24dp</dimen>
+    <dimen name="resize_corner_size">16dp</dimen>
+    <dimen name="task_menu_shadow_radius">32dp</dimen>
+    <dimen name="task_menu_corner_radius">16dp</dimen>
+    <dimen name="caption_height">32dp</dimen>
+    <dimen name="freeform_resize_handle">4dp</dimen>
+    <dimen name="freeform_resize_corner">30dp</dimen>
+    
+    <dimen name="split_divider_bar_width">10dp</dimen>
+    <dimen name="split_divider_corner_size">4dp</dimen>
+    <dimen name="starting_surface_icon_size">60dp</dimen>
+    <dimen name="starting_surface_default_icon_size">60dp</dimen>
+    <dimen name="drop_target_hover_area">20dp</dimen>
+    <dimen name="dismiss_circle_size">60dp</dimen>
+    <dimen name="dismiss_target_x_size">24dp</dimen>
+</resources>
